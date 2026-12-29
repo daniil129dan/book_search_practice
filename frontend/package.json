@@ -1,0 +1,27 @@
+{
+  "name": "book-search-practice-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host localhost --strictPort"
+  },
+  "dependencies": {
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/manrope": "^5.2.0",
+    "@fontsource/lora": "^5.2.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

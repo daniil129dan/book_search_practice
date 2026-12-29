@@ -1,0 +1,6 @@
+*
+!catalog/
+!catalog/*.py
+!requirements.txt
+!books.json
+catalog/__pycache__
